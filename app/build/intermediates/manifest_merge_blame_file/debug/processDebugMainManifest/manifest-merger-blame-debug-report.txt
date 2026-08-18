@@ -1,0 +1,200 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="kh.com.deepal.cambodia.vannak.voicecommands"
+4    android:versionCode="2026081816"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- For the short haptic pulse SpeakService gives on each widget/tile tap -->
+12    <uses-permission android:name="android.permission.VIBRATE" />
+12-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:5:5-66
+12-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:5:22-63
+13
+14    <permission
+14-->[androidx.core:core:1.12.0] /Users/digital/.gradle/caches/9.0.0/transforms/546189be616bde6762b263f5319ffc9b/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+15        android:name="kh.com.deepal.cambodia.vannak.voicecommands.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+15-->[androidx.core:core:1.12.0] /Users/digital/.gradle/caches/9.0.0/transforms/546189be616bde6762b263f5319ffc9b/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+16        android:protectionLevel="signature" />
+16-->[androidx.core:core:1.12.0] /Users/digital/.gradle/caches/9.0.0/transforms/546189be616bde6762b263f5319ffc9b/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+17
+18    <uses-permission android:name="kh.com.deepal.cambodia.vannak.voicecommands.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+18-->[androidx.core:core:1.12.0] /Users/digital/.gradle/caches/9.0.0/transforms/546189be616bde6762b263f5319ffc9b/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+18-->[androidx.core:core:1.12.0] /Users/digital/.gradle/caches/9.0.0/transforms/546189be616bde6762b263f5319ffc9b/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+19
+20    <application
+20-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:7:5-55:19
+21        android:allowBackup="true"
+21-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:8:9-35
+22        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+22-->[androidx.core:core:1.12.0] /Users/digital/.gradle/caches/9.0.0/transforms/546189be616bde6762b263f5319ffc9b/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+23        android:debuggable="true"
+24        android:extractNativeLibs="false"
+25        android:icon="@mipmap/ic_launcher"
+25-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:9:9-43
+26        android:label="@string/app_name"
+26-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:10:9-41
+27        android:roundIcon="@mipmap/ic_launcher_round"
+27-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:11:9-54
+28        android:supportsRtl="true"
+28-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:12:9-35
+29        android:theme="@style/Theme.App.Starting" >
+29-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:13:9-50
+30        <activity
+30-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:14:9-21:20
+31            android:name="kh.com.deepal.cambodia.vannak.voicecommands.MainActivity"
+31-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:15:13-84
+32            android:exported="true" >
+32-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:16:13-36
+33            <intent-filter>
+33-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:17:13-20:29
+34                <action android:name="android.intent.action.MAIN" />
+34-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:18:17-69
+34-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:18:25-66
+35
+36                <category android:name="android.intent.category.LAUNCHER" />
+36-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:19:17-77
+36-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:19:27-74
+37            </intent-filter>
+38        </activity>
+39
+40        <!--
+41             Home-screen "quick commands" widget. exported=true is required:
+42             the system (not our own process) sends the APPWIDGET_UPDATE
+43             broadcast this receiver listens for.
+44        -->
+45        <receiver
+45-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:26:9-35:20
+46            android:name="kh.com.deepal.cambodia.vannak.voicecommands.widget.DeepalCommandsWidgetProvider"
+46-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:27:13-107
+47            android:exported="true" >
+47-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:28:13-36
+48            <intent-filter>
+48-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:29:13-31:29
+49                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+49-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:30:17-84
+49-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:30:25-81
+50            </intent-filter>
+51
+52            <meta-data
+52-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:32:13-34:71
+53                android:name="android.appwidget.provider"
+53-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:33:17-58
+54                android:resource="@xml/deepal_commands_widget_info" />
+54-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:34:17-68
+55        </receiver>
+56
+57        <!--
+58             Headless "speak one phrase" service used by both the widget
+59             buttons and the Quick Settings tile below.
+60        -->
+61        <service
+61-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:39:9-41:40
+62            android:name="kh.com.deepal.cambodia.vannak.voicecommands.widget.SpeakService"
+62-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:40:13-91
+63            android:exported="false" />
+63-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:41:13-37
+64
+65        <!--
+66             Quick Settings tile ("Control Panel"). Must be exported with
+67             this exact permission so the system can bind to it.
+68        -->
+69        <service
+69-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:45:9-54:19
+70            android:name="kh.com.deepal.cambodia.vannak.voicecommands.widget.DeepalQuickSettingsTile"
+70-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:46:13-102
+71            android:exported="true"
+71-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:47:13-36
+72            android:icon="@drawable/ic_tile_mic"
+72-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:48:13-49
+73            android:label="@string/tile_label"
+73-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:49:13-47
+74            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE" >
+74-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:50:13-77
+75            <intent-filter>
+75-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:51:13-53:29
+76                <action android:name="android.service.quicksettings.action.QS_TILE" />
+76-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:52:17-87
+76-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/AndroidManifest.xml:52:25-84
+77            </intent-filter>
+78        </service>
+79
+80        <provider
+80-->[androidx.emoji2:emoji2:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/da0aac4f67dfdf6a509aacf2638942b8/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+81            android:name="androidx.startup.InitializationProvider"
+81-->[androidx.emoji2:emoji2:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/da0aac4f67dfdf6a509aacf2638942b8/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+82            android:authorities="kh.com.deepal.cambodia.vannak.voicecommands.androidx-startup"
+82-->[androidx.emoji2:emoji2:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/da0aac4f67dfdf6a509aacf2638942b8/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+83            android:exported="false" >
+83-->[androidx.emoji2:emoji2:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/da0aac4f67dfdf6a509aacf2638942b8/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+84            <meta-data
+84-->[androidx.emoji2:emoji2:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/da0aac4f67dfdf6a509aacf2638942b8/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+85                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+85-->[androidx.emoji2:emoji2:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/da0aac4f67dfdf6a509aacf2638942b8/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+86                android:value="androidx.startup" />
+86-->[androidx.emoji2:emoji2:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/da0aac4f67dfdf6a509aacf2638942b8/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+87            <meta-data
+87-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/digital/.gradle/caches/9.0.0/transforms/16f612d3fb8d7cef913a28f3930f74b1/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+88                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+88-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/digital/.gradle/caches/9.0.0/transforms/16f612d3fb8d7cef913a28f3930f74b1/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+89                android:value="androidx.startup" />
+89-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/digital/.gradle/caches/9.0.0/transforms/16f612d3fb8d7cef913a28f3930f74b1/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+90            <meta-data
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+91                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+92                android:value="androidx.startup" />
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+93        </provider>
+94
+95        <service
+95-->[androidx.room:room-runtime:2.6.1] /Users/digital/.gradle/caches/9.0.0/transforms/856235a6278b3bbc9a0958e6901cd50b/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+96            android:name="androidx.room.MultiInstanceInvalidationService"
+96-->[androidx.room:room-runtime:2.6.1] /Users/digital/.gradle/caches/9.0.0/transforms/856235a6278b3bbc9a0958e6901cd50b/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+97            android:directBootAware="true"
+97-->[androidx.room:room-runtime:2.6.1] /Users/digital/.gradle/caches/9.0.0/transforms/856235a6278b3bbc9a0958e6901cd50b/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+98            android:exported="false" />
+98-->[androidx.room:room-runtime:2.6.1] /Users/digital/.gradle/caches/9.0.0/transforms/856235a6278b3bbc9a0958e6901cd50b/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+99
+100        <receiver
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+101            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+102            android:directBootAware="false"
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+103            android:enabled="true"
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+104            android:exported="true"
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+105            android:permission="android.permission.DUMP" >
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+106            <intent-filter>
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+107                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+108            </intent-filter>
+109            <intent-filter>
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+110                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+111            </intent-filter>
+112            <intent-filter>
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+113                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+114            </intent-filter>
+115            <intent-filter>
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+116                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+117            </intent-filter>
+118        </receiver>
+119    </application>
+120
+121</manifest>

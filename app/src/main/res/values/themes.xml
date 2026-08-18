@@ -1,0 +1,15 @@
+<resources>
+
+    <!-- Shown instantly on cold start, before Compose/MainActivity has inflated anything -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#FFFFFF</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/deepal_icon_space</item>
+        <!-- No windowSplashScreenIconBackgroundColor: the logo already carries
+             its own white canvas, and omitting this avoids the system
+             circle-masking it, so the full square (mark + wordmark) shows. -->
+        <!-- Theme the Activity switches to right after the splash is dismissed -->
+        <item name="postSplashScreenTheme">@style/Theme.Material3.Dark</item>
+    </style>
+
+</resources>
+

@@ -1,0 +1,62 @@
+kh.com.deepal.cambodia.vannak.voicecommands.app-ui-geometry-release-0 /Users/digital/.gradle/caches/9.0.0/transforms/02be493306a385beaaa61969504f0ece/transformed/ui-geometry-release/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-cardview-1.0.0-1 /Users/digital/.gradle/caches/9.0.0/transforms/165f8d999190af78f8619892bc207f10/transformed/cardview-1.0.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-lifecycle-process-2.7.0-2 /Users/digital/.gradle/caches/9.0.0/transforms/16f612d3fb8d7cef913a28f3930f74b1/transformed/lifecycle-process-2.7.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-emoji2-views-helper-1.3.0-3 /Users/digital/.gradle/caches/9.0.0/transforms/21ce261ed55ac59c93becfdf11f80d87/transformed/emoji2-views-helper-1.3.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-recyclerview-1.1.0-4 /Users/digital/.gradle/caches/9.0.0/transforms/2263acfbd1d15189d7ba1442fb18afa5/transformed/recyclerview-1.1.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-lifecycle-viewmodel-savedstate-2.7.0-5 /Users/digital/.gradle/caches/9.0.0/transforms/22f264b18b006c94bad11a331bf3a583/transformed/lifecycle-viewmodel-savedstate-2.7.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-runtime-release-6 /Users/digital/.gradle/caches/9.0.0/transforms/23b6525c45f227ea0ecbb87a3b317208/transformed/runtime-release/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-runtime-saveable-release-7 /Users/digital/.gradle/caches/9.0.0/transforms/2761d7eb24a827ceb5a938b51a7b34d5/transformed/runtime-saveable-release/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-lifecycle-livedata-2.7.0-8 /Users/digital/.gradle/caches/9.0.0/transforms/283dbbfb8fca53ea96bf0da025370c7c/transformed/lifecycle-livedata-2.7.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-viewpager2-1.0.0-9 /Users/digital/.gradle/caches/9.0.0/transforms/2929ce955a867c951e8558ad7c4c2cda/transformed/viewpager2-1.0.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-lifecycle-viewmodel-ktx-2.7.0-10 /Users/digital/.gradle/caches/9.0.0/transforms/2d7b39d8494ddb7f6ef4c758040c1723/transformed/lifecycle-viewmodel-ktx-2.7.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-transition-1.2.0-11 /Users/digital/.gradle/caches/9.0.0/transforms/370bff13ab4c647fc9ac4a8a06f9b774/transformed/transition-1.2.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-appcompat-resources-1.6.1-12 /Users/digital/.gradle/caches/9.0.0/transforms/389509a7c9d790d46314abb0fbab7c25/transformed/appcompat-resources-1.6.1/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-room-ktx-2.6.1-13 /Users/digital/.gradle/caches/9.0.0/transforms/3ace572a181b57b661a93dad63944413/transformed/room-ktx-2.6.1/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-core-ktx-1.12.0-14 /Users/digital/.gradle/caches/9.0.0/transforms/3b07b631acd4a8aef3bd94cbafdf34e3/transformed/core-ktx-1.12.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-material-ripple-release-15 /Users/digital/.gradle/caches/9.0.0/transforms/4601dff22b915a54ac9a4fc4f6435ee7/transformed/material-ripple-release/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-core-1.12.0-16 /Users/digital/.gradle/caches/9.0.0/transforms/546189be616bde6762b263f5319ffc9b/transformed/core-1.12.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-lifecycle-runtime-ktx-2.7.0-17 /Users/digital/.gradle/caches/9.0.0/transforms/59967d85686c000ba3abd5cd53305819/transformed/lifecycle-runtime-ktx-2.7.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-animation-release-18 /Users/digital/.gradle/caches/9.0.0/transforms/661c9e58ac6c1e49706b63214a0b9861/transformed/animation-release/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-lifecycle-viewmodel-2.7.0-19 /Users/digital/.gradle/caches/9.0.0/transforms/662728d9c540799bab2f46619fdd3d85/transformed/lifecycle-viewmodel-2.7.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-savedstate-ktx-1.2.1-20 /Users/digital/.gradle/caches/9.0.0/transforms/6d864e042e6f4b6e74dcbfb4983d8099/transformed/savedstate-ktx-1.2.1/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-lifecycle-livedata-core-ktx-2.7.0-21 /Users/digital/.gradle/caches/9.0.0/transforms/6f98f30f678aa98dae3988101723124a/transformed/lifecycle-livedata-core-ktx-2.7.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-appcompat-1.6.1-22 /Users/digital/.gradle/caches/9.0.0/transforms/72d8fc0c973c747b40954b89d6ec2af5/transformed/appcompat-1.6.1/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-annotation-experimental-1.4.0-23 /Users/digital/.gradle/caches/9.0.0/transforms/765529423cc9f3921c8f7987b4205f41/transformed/annotation-experimental-1.4.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-lifecycle-livedata-core-2.7.0-24 /Users/digital/.gradle/caches/9.0.0/transforms/7774e1c51d46c374a2a9cec0bb22b163/transformed/lifecycle-livedata-core-2.7.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-drawerlayout-1.1.1-25 /Users/digital/.gradle/caches/9.0.0/transforms/778d37588432cf0ecf9bbaccfc712f63/transformed/drawerlayout-1.1.1/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-ui-graphics-release-26 /Users/digital/.gradle/caches/9.0.0/transforms/7a57b76d34cb918f1c50f1aa011dc560/transformed/ui-graphics-release/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-savedstate-1.2.1-27 /Users/digital/.gradle/caches/9.0.0/transforms/7c969536ef6218840eef4ef0cd134dee/transformed/savedstate-1.2.1/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-activity-compose-1.8.2-28 /Users/digital/.gradle/caches/9.0.0/transforms/7cbd14131e3eae3f6f0ac05424082f67/transformed/activity-compose-1.8.2/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-material-1.11.0-29 /Users/digital/.gradle/caches/9.0.0/transforms/8386a9a64c27738923f9b73c756f6fa6/transformed/material-1.11.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-room-runtime-2.6.1-30 /Users/digital/.gradle/caches/9.0.0/transforms/856235a6278b3bbc9a0958e6901cd50b/transformed/room-runtime-2.6.1/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-sqlite-framework-2.4.0-31 /Users/digital/.gradle/caches/9.0.0/transforms/86db8f1e50d073aec6d207e62f31a509/transformed/sqlite-framework-2.4.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-material-icons-extended-release-32 /Users/digital/.gradle/caches/9.0.0/transforms/8b8e4b0af85a6fa0377e8425d1c66b3b/transformed/material-icons-extended-release/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-ui-release-33 /Users/digital/.gradle/caches/9.0.0/transforms/997b1d56289fcca02fbf585f59d28a72/transformed/ui-release/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-sqlite-2.4.0-34 /Users/digital/.gradle/caches/9.0.0/transforms/a16b6bb1be9b59d4a1330a26560ac5cc/transformed/sqlite-2.4.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-ui-util-release-35 /Users/digital/.gradle/caches/9.0.0/transforms/a70cb60791a4a2e4eca85f13aa4588ae/transformed/ui-util-release/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-coordinatorlayout-1.1.0-36 /Users/digital/.gradle/caches/9.0.0/transforms/add04acdb8e873d0d61fb84b0fdd9b3b/transformed/coordinatorlayout-1.1.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-fragment-1.3.6-37 /Users/digital/.gradle/caches/9.0.0/transforms/b230d1230cab707be5f3335fc6eb8808/transformed/fragment-1.3.6/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-material3-release-38 /Users/digital/.gradle/caches/9.0.0/transforms/b4b743fbeb172139571dacf8422bc15e/transformed/material3-release/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-material-icons-core-release-39 /Users/digital/.gradle/caches/9.0.0/transforms/c0f4512989088f499a92fef64ac0a06b/transformed/material-icons-core-release/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-customview-poolingcontainer-1.0.0-40 /Users/digital/.gradle/caches/9.0.0/transforms/c3bd78ff1f5b8487cc766acd8625911e/transformed/customview-poolingcontainer-1.0.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-foundation-layout-release-41 /Users/digital/.gradle/caches/9.0.0/transforms/c41a43006529e7e3af9eacb14685975b/transformed/foundation-layout-release/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-core-runtime-2.2.0-42 /Users/digital/.gradle/caches/9.0.0/transforms/c543a2f23c7b69cd6025be89f5fedd01/transformed/core-runtime-2.2.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-activity-ktx-1.8.2-43 /Users/digital/.gradle/caches/9.0.0/transforms/c736a3d0fb781b991b4718d2b3f7ea2b/transformed/activity-ktx-1.8.2/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-animation-core-release-44 /Users/digital/.gradle/caches/9.0.0/transforms/c8d20bd32ce7dfe51cb8ddd00c699eb6/transformed/animation-core-release/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-ui-unit-release-45 /Users/digital/.gradle/caches/9.0.0/transforms/d154150529cfd13dc6bcb770f6b06e69/transformed/ui-unit-release/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-ui-text-release-46 /Users/digital/.gradle/caches/9.0.0/transforms/d397ed0effe1a6ef760234ad7c58614b/transformed/ui-text-release/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-profileinstaller-1.3.0-47 /Users/digital/.gradle/caches/9.0.0/transforms/d4b12e484dc8ac3d1e6cd99f6189ab9e/transformed/profileinstaller-1.3.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-startup-runtime-1.1.1-48 /Users/digital/.gradle/caches/9.0.0/transforms/d8e98f644cf782991053ec676052d0e0/transformed/startup-runtime-1.1.1/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-emoji2-1.3.0-49 /Users/digital/.gradle/caches/9.0.0/transforms/da0aac4f67dfdf6a509aacf2638942b8/transformed/emoji2-1.3.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-constraintlayout-2.0.1-50 /Users/digital/.gradle/caches/9.0.0/transforms/e2e2f9df7add818ea06339d1aabd725d/transformed/constraintlayout-2.0.1/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-lifecycle-runtime-2.7.0-51 /Users/digital/.gradle/caches/9.0.0/transforms/eee54fdc213768726adb8e976500affd/transformed/lifecycle-runtime-2.7.0/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-core-splashscreen-1.0.1-52 /Users/digital/.gradle/caches/9.0.0/transforms/f15ab96b59148025cf36abb93e734790/transformed/core-splashscreen-1.0.1/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-foundation-release-53 /Users/digital/.gradle/caches/9.0.0/transforms/f835197bca7e279e1e11137552511659/transformed/foundation-release/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-activity-1.8.2-54 /Users/digital/.gradle/caches/9.0.0/transforms/fe6d0f6cbf861c094d711ea4ea09d021/transformed/activity-1.8.2/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-pngs-55 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/build/generated/res/pngs/debug
+kh.com.deepal.cambodia.vannak.voicecommands.app-resValues-56 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/build/generated/res/resValues/debug
+kh.com.deepal.cambodia.vannak.voicecommands.app-packageDebugResources-57 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+kh.com.deepal.cambodia.vannak.voicecommands.app-packageDebugResources-58 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+kh.com.deepal.cambodia.vannak.voicecommands.app-debug-59 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/build/intermediates/merged_res/debug/mergeDebugResources
+kh.com.deepal.cambodia.vannak.voicecommands.app-debug-60 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/debug/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-main-61 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 11/app/src/main/res

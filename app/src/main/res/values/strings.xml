@@ -1,0 +1,182 @@
+<resources>
+    <!-- App UI Labels (Khmer) -->
+    <string name="app_name">Deepal Cambodia Command</string>
+    <string name="app_title">បញ្ជាសំឡេង Deepal S05</string>
+    <string name="voice_female">👩 សំឡេងស្រី (女声)</string>
+    <string name="voice_male">👨 សំឡេងប្រុស (男声)</string>
+    <string name="search_hint">ស្វែងរកពាក្យបញ្ជា...</string>
+    <string name="play_audio">ចាក់សំឡេង</string>
+
+    <!-- Home-screen widget: 6 curated quick-commands, 3x2 grid.
+         Each has a Khmer label (card title, same hierarchy as the in-app
+         GridCommandCard) plus the Chinese trigger phrase underneath.
+         Tapping the whole card speaks it - no icon needed to convey that. -->
+    <string name="widget_title">DEEPAL S05 · Quick Commands</string>
+    <string name="widget_description">Tap a card to speak it instantly, or tap the title to open the app.</string>
+
+    <string name="widget_wake">你好深蓝</string>
+    <string name="widget_wake_km">សួស្តី ឌីផល</string>
+
+    <string name="widget_exit">退下</string>
+    <string name="widget_exit_km">ចាកចេញ</string>
+
+    <string name="widget_ac_on">打开空调</string>
+    <string name="widget_ac_on_km">បើកម៉ាស៊ីនត្រជាក់</string>
+
+    <string name="widget_ac_off">关闭空调</string>
+    <string name="widget_ac_off_km">បិទម៉ាស៊ីនត្រជាក់</string>
+
+    <string name="widget_music_play">播放音乐</string>
+    <string name="widget_music_play_km">ចាក់ចម្រៀង</string>
+
+    <string name="widget_music_pause">暂停播放</string>
+    <string name="widget_music_pause_km">ផ្អាកការចាក់</string>
+
+    <!-- Quick Settings tile -->
+    <string name="tile_label">Deepal Voice</string>
+
+    <!-- Voice Command Dataset -->
+    <!-- Wake-up -->
+    <string name="cmd_wakeup_cat">Wake-up</string>
+    <string name="cmd_wakeup_1_cn">你好，深蓝</string>
+    <string name="cmd_wakeup_1_py">Nǐ hǎo, Shēnlán</string>
+    <string name="cmd_wakeup_1_km">សួស្តី ឌីផល (ពាក្យដាស់)</string>
+    <string name="cmd_wakeup_1_en">Hello Deepal</string>
+
+    <string name="cmd_wakeup_2_cn">退下 / 再见</string>
+    <string name="cmd_wakeup_2_py">Tuì xià / Zàijiàn</string>
+    <string name="cmd_wakeup_2_km">ចាកចេញ / លាហើយ</string>
+    <string name="cmd_wakeup_2_en">Exit Voice Assistant</string>
+
+    <!-- Climate -->
+    <string name="cmd_climate_cat">Climate</string>
+    <string name="cmd_climate_1_cn">打开空调</string>
+    <string name="cmd_climate_1_py">Dǎkāi kōngtiáo</string>
+    <string name="cmd_climate_1_km">បើកម៉ាស៊ីនត្រជាក់</string>
+    <string name="cmd_climate_1_en">Turn on AC</string>
+
+    <string name="cmd_climate_2_cn">我有点热</string>
+    <string name="cmd_climate_2_py">Wǒ yǒudiǎn rè</string>
+    <string name="cmd_climate_2_km">ខ្ញុំក្តៅបន្តិច (បន្ថយសីតុណ្ហភាព)</string>
+    <string name="cmd_climate_2_en">I\'m a bit hot</string>
+
+    <!-- Comfort -->
+    <string name="cmd_comfort_cat">Comfort</string>
+    <string name="cmd_comfort_1_cn">打开主驾座椅通风</string>
+    <string name="cmd_comfort_1_py">Dǎkāi zhǔjià zuòyǐ tōngfēng</string>
+    <string name="cmd_comfort_1_km">បើកកង្ហារកៅអីអ្នកបើកបរ</string>
+    <string name="cmd_comfort_1_en">Turn on seat ventilation</string>
+
+    <!-- S05 Exclusive -->
+    <string name="cmd_s05_cat">S05 Feature</string>
+    <string name="cmd_s05_1_cn">打开云台相机</string>
+    <string name="cmd_s05_1_py">Dǎkāi yúntái xiàngjī</string>
+    <string name="cmd_s05_1_km">បើកកាមេរ៉ាលើដំបូលឡាន</string>
+    <string name="cmd_s05_1_en">Turn on roof gimbal camera</string>
+
+    <!-- Navigation -->
+    <string name="cmd_nav_cat">Navigation</string>
+    <string name="cmd_nav_1_cn">搜索附近的充电桩</string>
+    <string name="cmd_nav_1_py">Sōusuǒ fùjìn de chōngdiàn zhuāng</string>
+    <string name="cmd_nav_1_km">ស្វែងរកទូសាកភ្លើងនៅជិតនេះ</string>
+    <string name="cmd_nav_1_en">Search nearby charging stations</string>
+
+    <!-- Driving -->
+    <string name="cmd_driving_cat">Driving</string>
+    <string name="cmd_driving_1_cn">切换到运动模式</string>
+    <string name="cmd_driving_1_py">Qiēhuàn dào yùndòng móshì</string>
+    <string name="cmd_driving_1_km">ផ្លាស់ប្តូរទៅ Sport Mode</string>
+    <string name="cmd_driving_1_en">Switch to Sport Mode</string>
+
+    <!-- ============================================================ -->
+    <!-- Full Deepal S05 Voice Command Reference (grid dataset)        -->
+    <!-- Each array item is "Chinese|Pinyin|Khmer|English"             -->
+    <!-- Every "/" alternative from the source list is split into its  -->
+    <!-- own standalone item, so each becomes its own grid card.       -->
+    <!-- ============================================================ -->
+
+    <string name="grp_wakeup">Wake-Up &amp; Assistant Controls</string>
+    <string-array name="grid_wakeup">
+        <item>你好深蓝|Nǐ hǎo Shēnlán|សួស្តី ឌីផល (ពាក្យដាស់)|Wake up assistant</item>
+        <item>退下|Tuì xià|ចាកចេញ|Exit voice assistant</item>
+        <item>再见|Zàijiàn|លាហើយ|Exit voice assistant</item>
+        <item>闭嘴|Bì zuǐ|ស្ងាត់|Stop speaking</item>
+        <item>闭嘴|Bì zuǐ|បិទសំឡេង|Mute assistant</item>
+        <item>调高音量|Tiáo gāo yīnliàng|បង្កើនសំឡេង|Volume up</item>
+        <item>调低音量|Tiáo dī yīnliàng|បន្ថយសំឡេង|Volume down</item>
+    </string-array>
+
+    <string name="grp_climate">Climate &amp; Comfort (空调与舒适度)</string>
+    <string-array name="grid_climate">
+        <item>打开空调|Dǎkāi kōngtiáo|បើកម៉ាស៊ីនត្រជាក់|Turn on air conditioner</item>
+        <item>关闭空调|Guānbì kōngtiáo|បិទម៉ាស៊ីនត្រជាក់|Turn off air conditioner</item>
+        <item>我有点热|Wǒ yǒudiǎn rè|ខ្ញុំក្តៅបន្តិច|I\'m a bit hot</item>
+        <item>我有点冷|Wǒ yǒudiǎn lěng|ខ្ញុំត្រជាក់បន្តិច|I\'m a bit cold</item>
+        <item>把温度调到22度|Bǎ wēndù tiáo dào èrshí\'èr dù|កំណត់សីតុណ្ហភាពត្រឹម ២២ដឺក្រេ|Set temperature to 22°C</item>
+        <item>打开主驾座椅加热|Dǎkāi zhǔjià zuòyǐ jiārè|បើកកម្ដៅកៅអីអ្នកបើកបរ|Turn on driver seat heating</item>
+        <item>打开主驾座椅通风|Dǎkāi zhǔjià zuòyǐ tōngfēng|បើកកង្ហារកៅអីអ្នកបើកបរ|Turn on driver seat ventilation</item>
+        <item>主驾靠背往后调一点|Zhǔjià kàobèi wǎng hòu tiáo yīdiǎn|លៃតម្រូវខ្នងកៅអីអ្នកបើកបរថយក្រោយបន្តិច|Adjust driver seat backrest further back</item>
+        <item>打开全景天幕晒帘|Dǎkāi quánjǐng tiānmù shàilián|បើកវាំងននថ្នាំងកញ្ចក់ដំបូល|Open panoramic sunshade</item>
+    </string-array>
+
+    <string name="grp_windows_doors">Windows, Doors &amp; Exterior (车窗、车门与外观)</string>
+    <string-array name="grid_windows_doors">
+        <item>打开车窗|Dǎkāi chēchuāng|បើកបង្អួច|Open all windows</item>
+        <item>关闭车窗|Guānbì chēchuāng|បិទបង្អួច|Close all windows</item>
+        <item>主驾车窗开一半|Zhǔjià chēchuāng kāi yībàn|បើកបង្អួចអ្នកបើកបរពាក់កណ្ដាល|Open driver window halfway</item>
+        <item>打开天窗|Dǎkāi tiānchuāng|បើកបង្អួចដំបូល|Open sunroof</item>
+        <item>打开后备箱|Dǎkāi hòubèixiāng|បើកកន្ត្រកខាងក្រោយ|Open trunk</item>
+        <item>打开后备箱|Dǎkāi hòubèixiāng|បើកកន្ត្រកខាងក្រោយ|Open tailgate</item>
+        <item>打开前备箱|Dǎkāi qiánbèi xiāng|បើកកន្ត្រកខាងមុខ|Open front trunk (frunk)</item>
+        <item>打开云台相机|Dǎkāi yúntái xiàngjī|បើកកាមេរ៉ាលើដំបូលឡាន|Turn on roof-mounted gimbal camera</item>
+        <item>拍照|Pāizhào|ថតរូប|Take a photo</item>
+        <item>录像|Lùxiàng|ថតវីដេអូ|Start recording video</item>
+    </string-array>
+
+    <string name="grp_navigation">Navigation &amp; Maps (导航)</string>
+    <string-array name="grid_navigation">
+        <item>导航去 [目的地]|Dǎoháng qù [destination]|នាំផ្លូវទៅ [ទីតាំង]|Navigate to [Location]</item>
+        <item>导航回家|Dǎoháng huíjiā|នាំផ្លូវទៅផ្ទះ|Navigate Home</item>
+        <item>去公司|Qù gōngsī|ទៅកន្លែងធ្វើការ|Navigate to Work</item>
+        <item>搜索附近的充电桩|Sōusuǒ fùjìn de chōngdiàn zhuāng|ស្វែងរកទូសាកភ្លើងនៅជិតនេះ|Search for nearby charging stations</item>
+        <item>变更目的地|Biàngēng mùdìdì|ប្ដូរទីតាំងគោលដៅ|Change destination</item>
+        <item>取消导航|Qǔxiāo dǎoháng|បោះបង់ការនាំផ្លូវ|Cancel navigation</item>
+        <item>放大地图|Fàngdà dìtú|ពង្រីកផែនទី|Zoom in map</item>
+        <item>缩小地图|Suōxiǎo dìtú|បង្រួមផែនទី|Zoom out map</item>
+    </string-array>
+
+    <string name="grp_driving_modes">Driving Modes, AR-HUD &amp; Car Controls (驾驶模式与车控)</string>
+    <string-array name="grid_driving_modes">
+        <item>切换到舒适模式|Qiēhuàn dào shūshì móshì|ប្ដូរទៅរបៀបស្រួល|Switch to Comfort mode</item>
+        <item>切换到运动模式|Qiēhuàn dào yùndòng móshì|ប្ដូរទៅរបៀបស្ព័រត|Switch to Sport mode</item>
+        <item>切换到经济模式|Qiēhuàn dào jīngjì móshì|ប្ដូរទៅរបៀបសន្សំសំចៃ|Switch to Eco mode</item>
+        <item>打开抬头显示|Dǎkāi táitóu xiǎnshì|បើកអេក្រង់បង្ហាញលើកញ្ចក់មុខ|Turn on AR-HUD</item>
+        <item>调高 HUD 亮度|Tiáo gāo HUD liàngdù|បង្កើនពន្លឺអេក្រង់ HUD|Increase AR-HUD brightness</item>
+        <item>打开陡坡缓降|Dǎkāi dǒupō huǎnjiàng|បើកប្រព័ន្ធជួយចុះទីទួល|Turn on Hill Descent Control</item>
+        <item>我要泊车|Wǒ yào bóchē|បើកប្រព័ន្ធចតឡានស្វ័យប្រវត្តិ|Activate Automatic Parking Assist</item>
+        <item>帮我找车位|Bāng wǒ zhǎo chēwèi|ស្វែងរកកន្លែងចត|Find parking space</item>
+        <item>打开360环视|Dǎkāi sānliùlíng huánshì|បើកកាមេរ៉ាមើលជុំវិញឡាន ៣៦០ដឺក្រេ|Open 360-degree camera view</item>
+    </string-array>
+
+    <string name="grp_media">Media &amp; Entertainment (多媒体与娱乐)</string>
+    <string-array name="grid_media">
+        <item>播放音乐|Bōfàng yīnyuè|ចាក់ចម្រៀង|Play music</item>
+        <item>暂停播放|Zàntíng bōfàng|ផ្អាកការចាក់|Pause playback</item>
+        <item>下一首|Xià yī shǒu|បទបន្ទាប់|Next song</item>
+        <item>上一首|Shàng yī shǒu|បទមុន|Previous song</item>
+        <item>播放周杰伦的歌|Bōfàng Zhōu Jiélún de gē|ចាក់បទចម្រៀងរបស់ [ឈ្មោះសិល្បករ]|Play songs by [Artist Name]</item>
+        <item>打开爱奇艺|Dǎkāi Àiqíyì|បើកកម្មវិធី iQIYI|Open iQIYI app</item>
+        <item>打开哔哩哔哩|Dǎkāi Bīlībīlī|បើកកម្មវិធី Bilibili|Open Bilibili app</item>
+        <item>屏幕旋转过来|Píngmù xuánzhuǎn guòlái|បង្វិលអេក្រង់ទៅអ្នកបើកបរ|Swivel screen toward driver</item>
+        <item>屏幕旋转过来|Píngmù xuánzhuǎn guòlái|បង្វិលអេក្រង់ទៅអ្នកដំណើរ|Swivel screen toward passenger</item>
+    </string-array>
+
+    <string name="grp_shortcuts">Shortcuts &amp; Scene Modes (快捷场景与模式)</string>
+    <string-array name="grid_shortcuts">
+        <item>小憩模式|Xiǎoqì móshì|បើករបៀបសម្រាក|Turn on Nap Mode</item>
+        <item>休息模式|Xiūxí móshì|បើករបៀបសម្រាក|Turn on Rest Mode</item>
+        <item>露营模式|Lùyíng móshì|បើករបៀបជំរុំ|Turn on Camping Mode</item>
+        <item>洗车模式|Xǐchē móshì|បើករបៀបលាងឡាន|Turn on Car Wash Mode</item>
+    </string-array>
+</resources>
+

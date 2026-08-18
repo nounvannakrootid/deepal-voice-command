@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- For the short haptic pulse SpeakService gives on each widget/tile tap -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.App.Starting">
+        <activity
+            android:name="kh.com.deepal.cambodia.vannak.voicecommands.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Home-screen "quick commands" widget. exported=true is required:
+             the system (not our own process) sends the APPWIDGET_UPDATE
+             broadcast this receiver listens for. -->
+        <receiver
+            android:name="kh.com.deepal.cambodia.vannak.voicecommands.widget.DeepalCommandsWidgetProvider"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/deepal_commands_widget_info" />
+        </receiver>
+
+        <!-- Headless "speak one phrase" service used by both the widget
+             buttons and the Quick Settings tile below. -->
+        <service
+            android:name="kh.com.deepal.cambodia.vannak.voicecommands.widget.SpeakService"
+            android:exported="false" />
+
+        <!-- Quick Settings tile ("Control Panel"). Must be exported with
+             this exact permission so the system can bind to it. -->
+        <service
+            android:name="kh.com.deepal.cambodia.vannak.voicecommands.widget.DeepalQuickSettingsTile"
+            android:exported="true"
+            android:icon="@drawable/ic_tile_mic"
+            android:label="@string/tile_label"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+    </application>
+
+</manifest>
