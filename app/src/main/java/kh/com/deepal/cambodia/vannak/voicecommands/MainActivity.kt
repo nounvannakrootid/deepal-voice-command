@@ -21,6 +21,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Edit
+import androidx.compose.material.icons.filled.Mic
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.VolumeUp
 import androidx.compose.material3.*
@@ -296,6 +297,36 @@ fun DeepalVoiceApp(
                         )
                     )
                 }
+            },
+            floatingActionButton = {
+                val wakeupCategory = stringResource(R.string.grp_wakeup)
+                // Prefer the actual "Wake up assistant" command from the data
+                // (in case someone renamed/edited it), falling back to the
+                // known phrase if it's ever missing or deleted.
+                val wakeCommand = remember(commands) {
+                    commands.firstOrNull { it.chinese == "你好深蓝" }
+                        ?: commands.firstOrNull { it.category == wakeupCategory }
+                }
+                val wakePhrase = wakeCommand?.chinese ?: "你好深蓝"
+
+                Box(
+                    modifier = Modifier
+                        .liquidGlass(shape = RoundedCornerShape(50), tint = GlassAccentGreen, fillAlpha = 0.42f, elevation = 10.dp)
+                        .clickable { onSpeak(wakePhrase, selectedGender) }
+                        .padding(horizontal = 18.dp, vertical = 14.dp),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(
+                            imageVector = Icons.Default.Mic,
+                            contentDescription = "Speak wake-up command",
+                            tint = Color.White,
+                            modifier = Modifier.size(20.dp)
+                        )
+                        Spacer(modifier = Modifier.width(8.dp))
+                        Text("Wake Up", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 13.sp)
+                    }
+                }
             }
         ) { padding ->
             Column(
@@ -319,6 +350,7 @@ fun DeepalVoiceApp(
                     columns = GridCells.Fixed(2),
                     horizontalArrangement = Arrangement.spacedBy(10.dp),
                     verticalArrangement = Arrangement.spacedBy(10.dp),
+                    contentPadding = PaddingValues(bottom = 90.dp),
                     modifier = Modifier.fillMaxSize()
                 ) {
                     filteredGroups.forEach { (title, groupItems) ->

@@ -12,7 +12,7 @@ android {
     compileSdk = 34
 
     val codeVersion: Int = SimpleDateFormat("yyyyMMddHH").format(Date()).toInt()
-    val releaseVersion = "1.0.0"
+    val releaseVersion = "1.0.1"
 
     defaultConfig {
         applicationId = "kh.com.deepal.cambodia.vannak.voicecommands"
