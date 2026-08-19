@@ -1,11 +1,11 @@
-#Wed Aug 19 09:07:27 ICT 2026
-base.0=/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/build/intermediates/dex/debug/mergeExtDexDebug/classes.dex
-base.1=/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/build/intermediates/dex/debug/mergeProjectDexDebug/0/classes.dex
-base.2=/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/build/intermediates/dex/debug/mergeProjectDexDebug/10/classes.dex
-base.3=/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/build/intermediates/dex/debug/mergeProjectDexDebug/5/classes.dex
-base.4=/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/build/intermediates/dex/debug/mergeProjectDexDebug/6/classes.dex
-base.5=/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/build/intermediates/dex/debug/mergeExtDexDebug/classes2.dex
-base.6=/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/build/intermediates/dex/debug/mergeExtDexDebug/classes3.dex
+#Wed Aug 19 16:28:17 ICT 2026
+base.0=/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/build/intermediates/dex/debug/mergeExtDexDebug/classes.dex
+base.1=/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/build/intermediates/dex/debug/mergeProjectDexDebug/0/classes.dex
+base.2=/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/build/intermediates/dex/debug/mergeProjectDexDebug/10/classes.dex
+base.3=/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/build/intermediates/dex/debug/mergeProjectDexDebug/5/classes.dex
+base.4=/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/build/intermediates/dex/debug/mergeProjectDexDebug/6/classes.dex
+base.5=/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/build/intermediates/dex/debug/mergeExtDexDebug/classes2.dex
+base.6=/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/build/intermediates/dex/debug/mergeExtDexDebug/classes3.dex
 path.0=classes.dex
 path.1=0/classes.dex
 path.2=10/classes.dex

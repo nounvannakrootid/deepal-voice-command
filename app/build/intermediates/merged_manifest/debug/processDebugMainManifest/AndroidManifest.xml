@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="kh.com.deepal.cambodia.vannak.voicecommands"
-    android:versionCode="2026081909"
-    android:versionName="1.0.1" >
+    android:versionCode="2026081916"
+    android:versionName="1.0.2" >
 
     <uses-sdk
         android:minSdkVersion="24"

@@ -5,21 +5,25 @@ import android.speech.tts.TextToSpeech
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.detectDragGesturesAfterLongPress
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
+import androidx.compose.foundation.lazy.grid.rememberLazyGridState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.DragHandle
 import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.Mic
 import androidx.compose.material.icons.filled.Search
@@ -31,9 +35,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.blur
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shape
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
@@ -205,7 +212,7 @@ fun LiquidGlassBackdrop(modifier: Modifier = Modifier) {
     }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalFoundationApi::class)
 @Composable
 fun DeepalVoiceApp(
     repository: CommandRepository,
@@ -229,26 +236,47 @@ fun DeepalVoiceApp(
     var editorOpen by remember { mutableStateOf(false) }
     var editingCommand by remember { mutableStateOf<VoiceCommand?>(null) }
 
-    // Group by category, preserving first-appearance order (which follows id order).
-    val groupedCommands: List<Pair<String, List<VoiceCommand>>> = remember(commands) {
+    // --- Drag-and-drop reordering state ---------------------------------
+    val gridState = rememberLazyGridState()
+    // Locally mutable mirror of `commands`, reordered live during a drag.
+    // Only re-synced from the DB flow while nothing is being dragged, so an
+    // in-flight drag never gets clobbered by a recomposition from Room.
+    val orderedCommands = remember { mutableStateListOf<VoiceCommand>() }
+    var draggedItemId by remember { mutableStateOf<Long?>(null) }
+    var dragTranslation by remember { mutableStateOf(Offset.Zero) }
+    var dragStartOffset by remember { mutableStateOf(Offset.Zero) }
+    var dragItemSize by remember { mutableStateOf(Offset.Zero) }
+
+    LaunchedEffect(commands) {
+        if (draggedItemId == null) {
+            orderedCommands.clear()
+            orderedCommands.addAll(commands)
+        }
+    }
+
+    val idToCommand = orderedCommands.associateBy { it.id }
+
+    // Group by category, preserving sortOrder (drag-and-drop order). Computed
+    // directly (not `remember`-cached) since orderedCommands is a
+    // SnapshotStateList - reading it here is what makes recomposition react
+    // to in-place mutations like the swaps a drag performs.
+    val groupedCommands: List<Pair<String, List<VoiceCommand>>> = run {
         val map = LinkedHashMap<String, MutableList<VoiceCommand>>()
-        commands.forEach { cmd -> map.getOrPut(cmd.category) { mutableListOf() }.add(cmd) }
+        orderedCommands.forEach { cmd -> map.getOrPut(cmd.category) { mutableListOf() }.add(cmd) }
         map.map { it.key to it.value }
     }
 
-    val filteredGroups = remember(searchQuery, groupedCommands) {
-        if (searchQuery.isBlank()) {
-            groupedCommands
-        } else {
-            groupedCommands.mapNotNull { (title, items) ->
-                val matches = items.filter {
-                    it.chinese.contains(searchQuery, true) ||
-                    it.pinyin.contains(searchQuery, true) ||
-                    it.khmer.contains(searchQuery, true) ||
-                    it.english.contains(searchQuery, true)
-                }
-                if (matches.isEmpty()) null else title to matches
+    val filteredGroups = if (searchQuery.isBlank()) {
+        groupedCommands
+    } else {
+        groupedCommands.mapNotNull { (title, items) ->
+            val matches = items.filter {
+                it.chinese.contains(searchQuery, true) ||
+                it.pinyin.contains(searchQuery, true) ||
+                it.khmer.contains(searchQuery, true) ||
+                it.english.contains(searchQuery, true)
             }
+            if (matches.isEmpty()) null else title to matches
         }
     }
 
@@ -347,6 +375,7 @@ fun DeepalVoiceApp(
                 Spacer(modifier = Modifier.height(14.dp))
 
                 LazyVerticalGrid(
+                    state = gridState,
                     columns = GridCells.Fixed(2),
                     horizontalArrangement = Arrangement.spacedBy(10.dp),
                     verticalArrangement = Arrangement.spacedBy(10.dp),
@@ -359,6 +388,7 @@ fun DeepalVoiceApp(
                             GroupHeader(title)
                         }
                         items(groupItems, key = { it.id }) { cmd ->
+                            val isDragged = cmd.id == draggedItemId
                             GridCommandCard(
                                 command = cmd,
                                 selectedGender = selectedGender,
@@ -366,7 +396,51 @@ fun DeepalVoiceApp(
                                 onEditClick = {
                                     editingCommand = cmd
                                     editorOpen = true
-                                }
+                                },
+                                isDragged = isDragged,
+                                dragOffset = if (isDragged) dragTranslation else Offset.Zero,
+                                onDragStart = {
+                                    draggedItemId = cmd.id
+                                    dragTranslation = Offset.Zero
+                                    val info = gridState.layoutInfo.visibleItemsInfo.find { it.key == cmd.id }
+                                    dragStartOffset = info?.offset?.let { Offset(it.x.toFloat(), it.y.toFloat()) } ?: Offset.Zero
+                                    dragItemSize = info?.size?.let { Offset(it.width.toFloat(), it.height.toFloat()) } ?: Offset.Zero
+                                },
+                                onDragDelta = { delta -> dragTranslation += delta },
+                                onDragEnd = {
+                                    val draggedId = draggedItemId
+                                    val draggedCmd = draggedId?.let { idToCommand[it] }
+                                    if (draggedId != null && draggedCmd != null) {
+                                        // Where the card visually ended up, in grid coordinates.
+                                        val virtualCenter = dragStartOffset + dragTranslation + dragItemSize / 2f
+                                        val hoveredInfo = gridState.layoutInfo.visibleItemsInfo.firstOrNull { info ->
+                                            val key = info.key
+                                            key is Long && key != draggedId &&
+                                                virtualCenter.x >= info.offset.x && virtualCenter.x <= info.offset.x + info.size.width &&
+                                                virtualCenter.y >= info.offset.y && virtualCenter.y <= info.offset.y + info.size.height
+                                        }
+                                        if (hoveredInfo != null) {
+                                            val hoveredId = hoveredInfo.key as Long
+                                            val hoveredCmd = idToCommand[hoveredId]
+                                            // Only reorder within the same category - dragging into
+                                            // another category's area is a no-op, the card just
+                                            // snaps back to its own group.
+                                            if (hoveredCmd != null && hoveredCmd.category == draggedCmd.category) {
+                                                val fromIndex = orderedCommands.indexOfFirst { it.id == draggedId }
+                                                val toIndex = orderedCommands.indexOfFirst { it.id == hoveredId }
+                                                if (fromIndex != -1 && toIndex != -1 && fromIndex != toIndex) {
+                                                    val moved = orderedCommands.removeAt(fromIndex)
+                                                    orderedCommands.add(toIndex, moved)
+                                                }
+                                            }
+                                        }
+                                        val categoryList = orderedCommands.filter { it.category == draggedCmd.category }
+                                        scope.launch { repository.reorder(categoryList) }
+                                    }
+                                    draggedItemId = null
+                                    dragTranslation = Offset.Zero
+                                },
+                                modifier = if (isDragged) Modifier else Modifier.animateItemPlacement()
                             )
                         }
                     }
@@ -512,7 +586,9 @@ fun GlassSegment(
  * any individual command's text is. Khmer is the lead/title language, with
  * Chinese/Pinyin/English as supporting detail. A small edit icon opens the
  * update/delete dialog; the play button always renders above every other
- * view in the card via an explicit zIndex.
+ * view in the card via an explicit zIndex; a drag handle (top-start) lets
+ * the whole card be long-pressed and dragged to reorder it within its
+ * category.
  */
 private val GRID_CARD_HEIGHT = 168.dp
 
@@ -521,18 +597,66 @@ fun GridCommandCard(
     command: VoiceCommand,
     selectedGender: VoiceGender,
     onPlayClick: () -> Unit,
-    onEditClick: () -> Unit
+    onEditClick: () -> Unit,
+    isDragged: Boolean,
+    dragOffset: Offset,
+    onDragStart: () -> Unit,
+    onDragDelta: (Offset) -> Unit,
+    onDragEnd: () -> Unit,
+    modifier: Modifier = Modifier
 ) {
     val accent = if (selectedGender == VoiceGender.FEMALE) GlassAccentGreen else GlassAccentBlue
 
     Box(
-        modifier = Modifier
+        modifier = modifier
             .fillMaxWidth()
             .height(GRID_CARD_HEIGHT)
-            .liquidGlass(shape = RoundedCornerShape(20.dp), fillAlpha = 0.13f, elevation = 8.dp)
+            .zIndex(if (isDragged) 30f else 0f)
+            .graphicsLayer {
+                translationX = dragOffset.x
+                translationY = dragOffset.y
+                scaleX = if (isDragged) 1.05f else 1f
+                scaleY = if (isDragged) 1.05f else 1f
+            }
+            .liquidGlass(
+                shape = RoundedCornerShape(20.dp),
+                tint = if (isDragged) accent else Color.White,
+                fillAlpha = if (isDragged) 0.30f else 0.13f,
+                elevation = if (isDragged) 18.dp else 8.dp
+            )
     ) {
         Column(modifier = Modifier.padding(12.dp).fillMaxSize()) {
-            Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
+            Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                // Drag handle: long-press then drag to reorder within this
+                // command's category. Grabbing this small handle moves the
+                // whole card, since the offset it drives is applied to the
+                // outer Box above, not just this icon.
+                Box(
+                    modifier = Modifier
+                        .size(22.dp)
+                        .clip(CircleShape)
+                        .background(Color.White.copy(alpha = 0.10f))
+                        .pointerInput(command.id) {
+                            detectDragGesturesAfterLongPress(
+                                onDragStart = { onDragStart() },
+                                onDrag = { change, amount ->
+                                    change.consume()
+                                    onDragDelta(amount)
+                                },
+                                onDragEnd = { onDragEnd() },
+                                onDragCancel = { onDragEnd() }
+                            )
+                        },
+                    contentAlignment = Alignment.Center
+                ) {
+                    Icon(
+                        imageVector = Icons.Default.DragHandle,
+                        contentDescription = "Drag to reorder",
+                        tint = Color.White.copy(alpha = 0.6f),
+                        modifier = Modifier.size(14.dp)
+                    )
+                }
+
                 Box(
                     modifier = Modifier
                         .size(22.dp)

@@ -1,8 +1,8 @@
 1<?xml version="1.0" encoding="utf-8"?>
 2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
 3    package="kh.com.deepal.cambodia.vannak.voicecommands"
-4    android:versionCode="2026081909"
-5    android:versionName="1.0.1" >
+4    android:versionCode="2026081916"
+5    android:versionName="1.0.2" >
 6
 7    <uses-sdk
 8        android:minSdkVersion="24"
@@ -10,8 +10,8 @@
 10
 11    <!-- For the short haptic pulse SpeakService gives on each widget/tile tap -->
 12    <uses-permission android:name="android.permission.VIBRATE" />
-12-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:5:5-66
-12-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:5:22-63
+12-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:5:5-66
+12-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:5:22-63
 13
 14    <permission
 14-->[androidx.core:core:1.12.0] /Users/digital/.gradle/caches/9.0.0/transforms/546189be616bde6762b263f5319ffc9b/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
@@ -25,38 +25,38 @@
 18-->[androidx.core:core:1.12.0] /Users/digital/.gradle/caches/9.0.0/transforms/546189be616bde6762b263f5319ffc9b/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
 19
 20    <application
-20-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:7:5-55:19
+20-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:7:5-55:19
 21        android:allowBackup="true"
-21-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:8:9-35
+21-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:8:9-35
 22        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
 22-->[androidx.core:core:1.12.0] /Users/digital/.gradle/caches/9.0.0/transforms/546189be616bde6762b263f5319ffc9b/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
 23        android:debuggable="true"
 24        android:extractNativeLibs="false"
 25        android:icon="@mipmap/ic_launcher"
-25-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:9:9-43
+25-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:9:9-43
 26        android:label="@string/app_name"
-26-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:10:9-41
+26-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:10:9-41
 27        android:roundIcon="@mipmap/ic_launcher_round"
-27-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:11:9-54
+27-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:11:9-54
 28        android:supportsRtl="true"
-28-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:12:9-35
+28-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:12:9-35
 29        android:theme="@style/Theme.App.Starting" >
-29-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:13:9-50
+29-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:13:9-50
 30        <activity
-30-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:14:9-21:20
+30-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:14:9-21:20
 31            android:name="kh.com.deepal.cambodia.vannak.voicecommands.MainActivity"
-31-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:15:13-84
+31-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:15:13-84
 32            android:exported="true" >
-32-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:16:13-36
+32-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:16:13-36
 33            <intent-filter>
-33-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:17:13-20:29
+33-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:17:13-20:29
 34                <action android:name="android.intent.action.MAIN" />
-34-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:18:17-69
-34-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:18:25-66
+34-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:18:17-69
+34-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:18:25-66
 35
 36                <category android:name="android.intent.category.LAUNCHER" />
-36-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:19:17-77
-36-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:19:27-74
+36-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:19:17-77
+36-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:19:27-74
 37            </intent-filter>
 38        </activity>
 39
@@ -66,24 +66,24 @@
 43             broadcast this receiver listens for.
 44        -->
 45        <receiver
-45-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:26:9-35:20
+45-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:26:9-35:20
 46            android:name="kh.com.deepal.cambodia.vannak.voicecommands.widget.DeepalCommandsWidgetProvider"
-46-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:27:13-107
+46-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:27:13-107
 47            android:exported="true" >
-47-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:28:13-36
+47-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:28:13-36
 48            <intent-filter>
-48-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:29:13-31:29
+48-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:29:13-31:29
 49                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-49-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:30:17-84
-49-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:30:25-81
+49-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:30:17-84
+49-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:30:25-81
 50            </intent-filter>
 51
 52            <meta-data
-52-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:32:13-34:71
+52-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:32:13-34:71
 53                android:name="android.appwidget.provider"
-53-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:33:17-58
+53-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:33:17-58
 54                android:resource="@xml/deepal_commands_widget_info" />
-54-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:34:17-68
+54-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:34:17-68
 55        </receiver>
 56
 57        <!--
@@ -91,33 +91,33 @@
 59             buttons and the Quick Settings tile below.
 60        -->
 61        <service
-61-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:39:9-41:40
+61-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:39:9-41:40
 62            android:name="kh.com.deepal.cambodia.vannak.voicecommands.widget.SpeakService"
-62-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:40:13-91
+62-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:40:13-91
 63            android:exported="false" />
-63-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:41:13-37
+63-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:41:13-37
 64
 65        <!--
 66             Quick Settings tile ("Control Panel"). Must be exported with
 67             this exact permission so the system can bind to it.
 68        -->
 69        <service
-69-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:45:9-54:19
+69-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:45:9-54:19
 70            android:name="kh.com.deepal.cambodia.vannak.voicecommands.widget.DeepalQuickSettingsTile"
-70-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:46:13-102
+70-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:46:13-102
 71            android:exported="true"
-71-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:47:13-36
+71-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:47:13-36
 72            android:icon="@drawable/ic_tile_mic"
-72-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:48:13-49
+72-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:48:13-49
 73            android:label="@string/tile_label"
-73-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:49:13-47
+73-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:49:13-47
 74            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE" >
-74-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:50:13-77
+74-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:50:13-77
 75            <intent-filter>
-75-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:51:13-53:29
+75-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:51:13-53:29
 76                <action android:name="android.service.quicksettings.action.QS_TILE" />
-76-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:52:17-87
-76-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:52:25-84
+76-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:52:17-87
+76-->/Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:52:25-84
 77            </intent-filter>
 78        </service>
 79

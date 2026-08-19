@@ -31,12 +31,12 @@ public final class AppDatabase_Impl extends AppDatabase {
   @Override
   @NonNull
   protected SupportSQLiteOpenHelper createOpenHelper(@NonNull final DatabaseConfiguration config) {
-    final SupportSQLiteOpenHelper.Callback _openCallback = new RoomOpenHelper(config, new RoomOpenHelper.Delegate(1) {
+    final SupportSQLiteOpenHelper.Callback _openCallback = new RoomOpenHelper(config, new RoomOpenHelper.Delegate(2) {
       @Override
       public void createAllTables(@NonNull final SupportSQLiteDatabase db) {
-        db.execSQL("CREATE TABLE IF NOT EXISTS `voice_commands` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `category` TEXT NOT NULL, `chinese` TEXT NOT NULL, `pinyin` TEXT NOT NULL, `khmer` TEXT NOT NULL, `english` TEXT NOT NULL)");
+        db.execSQL("CREATE TABLE IF NOT EXISTS `voice_commands` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `category` TEXT NOT NULL, `chinese` TEXT NOT NULL, `pinyin` TEXT NOT NULL, `khmer` TEXT NOT NULL, `english` TEXT NOT NULL, `sortOrder` INTEGER NOT NULL)");
         db.execSQL("CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)");
-        db.execSQL("INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'd4fa6e66aa07206372432999c11ddc8d')");
+        db.execSQL("INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '539850fbdeeb40d1881f5c3651a5271d')");
       }
 
       @Override
@@ -85,13 +85,14 @@ public final class AppDatabase_Impl extends AppDatabase {
       @NonNull
       public RoomOpenHelper.ValidationResult onValidateSchema(
           @NonNull final SupportSQLiteDatabase db) {
-        final HashMap<String, TableInfo.Column> _columnsVoiceCommands = new HashMap<String, TableInfo.Column>(6);
+        final HashMap<String, TableInfo.Column> _columnsVoiceCommands = new HashMap<String, TableInfo.Column>(7);
         _columnsVoiceCommands.put("id", new TableInfo.Column("id", "INTEGER", true, 1, null, TableInfo.CREATED_FROM_ENTITY));
         _columnsVoiceCommands.put("category", new TableInfo.Column("category", "TEXT", true, 0, null, TableInfo.CREATED_FROM_ENTITY));
         _columnsVoiceCommands.put("chinese", new TableInfo.Column("chinese", "TEXT", true, 0, null, TableInfo.CREATED_FROM_ENTITY));
         _columnsVoiceCommands.put("pinyin", new TableInfo.Column("pinyin", "TEXT", true, 0, null, TableInfo.CREATED_FROM_ENTITY));
         _columnsVoiceCommands.put("khmer", new TableInfo.Column("khmer", "TEXT", true, 0, null, TableInfo.CREATED_FROM_ENTITY));
         _columnsVoiceCommands.put("english", new TableInfo.Column("english", "TEXT", true, 0, null, TableInfo.CREATED_FROM_ENTITY));
+        _columnsVoiceCommands.put("sortOrder", new TableInfo.Column("sortOrder", "INTEGER", true, 0, null, TableInfo.CREATED_FROM_ENTITY));
         final HashSet<TableInfo.ForeignKey> _foreignKeysVoiceCommands = new HashSet<TableInfo.ForeignKey>(0);
         final HashSet<TableInfo.Index> _indicesVoiceCommands = new HashSet<TableInfo.Index>(0);
         final TableInfo _infoVoiceCommands = new TableInfo("voice_commands", _columnsVoiceCommands, _foreignKeysVoiceCommands, _indicesVoiceCommands);
@@ -103,7 +104,7 @@ public final class AppDatabase_Impl extends AppDatabase {
         }
         return new RoomOpenHelper.ValidationResult(true, null);
       }
-    }, "d4fa6e66aa07206372432999c11ddc8d", "4922ff7050aaa562d69bf7a0ddc5159e");
+    }, "539850fbdeeb40d1881f5c3651a5271d", "a0ca319e7470d5e45e2c8a0c3a4d1573");
     final SupportSQLiteOpenHelper.Configuration _sqliteConfig = SupportSQLiteOpenHelper.Configuration.builder(config.context).name(config.name).callback(_openCallback).build();
     final SupportSQLiteOpenHelper _helper = config.sqliteOpenHelperFactory.create(_sqliteConfig);
     return _helper;

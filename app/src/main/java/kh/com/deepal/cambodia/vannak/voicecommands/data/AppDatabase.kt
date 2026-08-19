@@ -5,7 +5,7 @@ import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
 
-@Database(entities = [VoiceCommand::class], version = 1, exportSchema = false)
+@Database(entities = [VoiceCommand::class], version = 2, exportSchema = false)
 abstract class AppDatabase : RoomDatabase() {
 
     abstract fun voiceCommandDao(): VoiceCommandDao
@@ -19,7 +19,15 @@ abstract class AppDatabase : RoomDatabase() {
                     context.applicationContext,
                     AppDatabase::class.java,
                     "deepal_voice_commands.db"
-                ).build().also { INSTANCE = it }
+                )
+                    // version 1 -> 2 added sortOrder for drag-and-drop reordering.
+                    // No real migration path is worth writing for a dev-stage app
+                    // with no production installs yet - this just wipes and
+                    // reseeds (seedIfEmpty() runs again automatically) rather
+                    // than crashing on the schema change.
+                    .fallbackToDestructiveMigration()
+                    .build()
+                    .also { INSTANCE = it }
             }
     }
 }

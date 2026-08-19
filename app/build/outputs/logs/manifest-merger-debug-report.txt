@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:2:1-57:12
-INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:2:1-57:12
-INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:2:1-57:12
-INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:2:1-57:12
+ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:2:1-57:12
+INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:2:1-57:12
+INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:2:1-57:12
+INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:2:1-57:12
 MERGED from [com.google.android.material:material:1.11.0] /Users/digital/.gradle/caches/9.0.0/transforms/8386a9a64c27738923f9b73c756f6fa6/transformed/material-1.11.0/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/digital/.gradle/caches/9.0.0/transforms/e2e2f9df7add818ea06339d1aabd725d/transformed/constraintlayout-2.0.1/AndroidManifest.xml:2:1-11:12
 MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/digital/.gradle/caches/9.0.0/transforms/389509a7c9d790d46314abb0fbab7c25/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
@@ -75,20 +75,20 @@ MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/
 MERGED from [androidx.print:print:1.0.0] /Users/digital/.gradle/caches/9.0.0/transforms/28ecae7048eafb64ea8ed67151aa41ad/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/digital/.gradle/caches/9.0.0/transforms/3ae6ad86f272dcccecc7f80e95f15eb2/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
 	package
-		INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml
 	android:versionName
-		INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml
 	android:versionCode
-		INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml
 	xmlns:android
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:2:11-69
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:2:11-69
 uses-permission#android.permission.VIBRATE
-ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:5:5-66
+ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:5:5-66
 	android:name
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:5:22-63
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:5:22-63
 application
-ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:7:5-55:19
-INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:7:5-55:19
+ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:7:5-55:19
+INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:7:5-55:19
 MERGED from [com.google.android.material:material:1.11.0] /Users/digital/.gradle/caches/9.0.0/transforms/8386a9a64c27738923f9b73c756f6fa6/transformed/material-1.11.0/AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.11.0] /Users/digital/.gradle/caches/9.0.0/transforms/8386a9a64c27738923f9b73c756f6fa6/transformed/material-1.11.0/AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/digital/.gradle/caches/9.0.0/transforms/e2e2f9df7add818ea06339d1aabd725d/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
@@ -108,83 +108,83 @@ MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/digital/.g
 MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/digital/.gradle/caches/9.0.0/transforms/d8e98f644cf782991053ec676052d0e0/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
 MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/digital/.gradle/caches/9.0.0/transforms/d8e98f644cf782991053ec676052d0e0/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
 	android:extractNativeLibs
-		INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.12.0] /Users/digital/.gradle/caches/9.0.0/transforms/546189be616bde6762b263f5319ffc9b/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:12:9-35
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:12:9-35
 	android:label
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:10:9-41
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:10:9-41
 	android:roundIcon
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:11:9-54
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:11:9-54
 	android:icon
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:9:9-43
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:9:9-43
 	android:allowBackup
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:8:9-35
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:8:9-35
 	android:theme
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:13:9-50
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:13:9-50
 activity#kh.com.deepal.cambodia.vannak.voicecommands.MainActivity
-ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:14:9-21:20
+ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:14:9-21:20
 	android:exported
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:16:13-36
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:16:13-36
 	android:name
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:15:13-84
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:15:13-84
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:17:13-20:29
+ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:17:13-20:29
 action#android.intent.action.MAIN
-ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:18:17-69
+ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:18:17-69
 	android:name
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:18:25-66
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:18:25-66
 category#android.intent.category.LAUNCHER
-ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:19:17-77
+ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:19:17-77
 	android:name
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:19:27-74
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:19:27-74
 receiver#kh.com.deepal.cambodia.vannak.voicecommands.widget.DeepalCommandsWidgetProvider
-ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:26:9-35:20
+ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:26:9-35:20
 	android:exported
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:28:13-36
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:28:13-36
 	android:name
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:27:13-107
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:27:13-107
 intent-filter#action:name:android.appwidget.action.APPWIDGET_UPDATE
-ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:29:13-31:29
+ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:29:13-31:29
 action#android.appwidget.action.APPWIDGET_UPDATE
-ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:30:17-84
+ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:30:17-84
 	android:name
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:30:25-81
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:30:25-81
 meta-data#android.appwidget.provider
-ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:32:13-34:71
+ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:32:13-34:71
 	android:resource
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:34:17-68
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:34:17-68
 	android:name
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:33:17-58
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:33:17-58
 service#kh.com.deepal.cambodia.vannak.voicecommands.widget.SpeakService
-ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:39:9-41:40
+ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:39:9-41:40
 	android:exported
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:41:13-37
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:41:13-37
 	android:name
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:40:13-91
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:40:13-91
 service#kh.com.deepal.cambodia.vannak.voicecommands.widget.DeepalQuickSettingsTile
-ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:45:9-54:19
+ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:45:9-54:19
 	android:label
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:49:13-47
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:49:13-47
 	android:exported
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:47:13-36
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:47:13-36
 	android:permission
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:50:13-77
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:50:13-77
 	android:icon
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:48:13-49
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:48:13-49
 	android:name
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:46:13-102
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:46:13-102
 intent-filter#action:name:android.service.quicksettings.action.QS_TILE
-ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:51:13-53:29
+ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:51:13-53:29
 action#android.service.quicksettings.action.QS_TILE
-ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:52:17-87
+ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:52:17-87
 	android:name
-		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml:52:25-84
+		ADDED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml:52:25-84
 uses-sdk
-INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
-INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml
-INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml
+INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml
+INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml
 MERGED from [com.google.android.material:material:1.11.0] /Users/digital/.gradle/caches/9.0.0/transforms/8386a9a64c27738923f9b73c756f6fa6/transformed/material-1.11.0/AndroidManifest.xml:20:5-44
 MERGED from [com.google.android.material:material:1.11.0] /Users/digital/.gradle/caches/9.0.0/transforms/8386a9a64c27738923f9b73c756f6fa6/transformed/material-1.11.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/digital/.gradle/caches/9.0.0/transforms/e2e2f9df7add818ea06339d1aabd725d/transformed/constraintlayout-2.0.1/AndroidManifest.xml:5:5-7:41
@@ -326,9 +326,9 @@ MERGED from [androidx.print:print:1.0.0] /Users/digital/.gradle/caches/9.0.0/tra
 MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/digital/.gradle/caches/9.0.0/transforms/3ae6ad86f272dcccecc7f80e95f15eb2/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/digital/.gradle/caches/9.0.0/transforms/3ae6ad86f272dcccecc7f80e95f15eb2/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
 	android:targetSdkVersion
-		INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml
 	android:minSdkVersion
-		INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/AndroidManifest.xml
 provider#androidx.startup.InitializationProvider
 ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/digital/.gradle/caches/9.0.0/transforms/da0aac4f67dfdf6a509aacf2638942b8/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
 MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/digital/.gradle/caches/9.0.0/transforms/16f612d3fb8d7cef913a28f3930f74b1/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20

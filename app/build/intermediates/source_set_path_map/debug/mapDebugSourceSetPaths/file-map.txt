@@ -53,10 +53,10 @@ kh.com.deepal.cambodia.vannak.voicecommands.app-lifecycle-runtime-2.7.0-51 /User
 kh.com.deepal.cambodia.vannak.voicecommands.app-core-splashscreen-1.0.1-52 /Users/digital/.gradle/caches/9.0.0/transforms/f15ab96b59148025cf36abb93e734790/transformed/core-splashscreen-1.0.1/res
 kh.com.deepal.cambodia.vannak.voicecommands.app-foundation-release-53 /Users/digital/.gradle/caches/9.0.0/transforms/f835197bca7e279e1e11137552511659/transformed/foundation-release/res
 kh.com.deepal.cambodia.vannak.voicecommands.app-activity-1.8.2-54 /Users/digital/.gradle/caches/9.0.0/transforms/fe6d0f6cbf861c094d711ea4ea09d021/transformed/activity-1.8.2/res
-kh.com.deepal.cambodia.vannak.voicecommands.app-pngs-55 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/build/generated/res/pngs/debug
-kh.com.deepal.cambodia.vannak.voicecommands.app-resValues-56 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/build/generated/res/resValues/debug
-kh.com.deepal.cambodia.vannak.voicecommands.app-packageDebugResources-57 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
-kh.com.deepal.cambodia.vannak.voicecommands.app-packageDebugResources-58 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
-kh.com.deepal.cambodia.vannak.voicecommands.app-debug-59 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/build/intermediates/merged_res/debug/mergeDebugResources
-kh.com.deepal.cambodia.vannak.voicecommands.app-debug-60 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/debug/res
-kh.com.deepal.cambodia.vannak.voicecommands.app-main-61 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 12/app/src/main/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-pngs-55 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/build/generated/res/pngs/debug
+kh.com.deepal.cambodia.vannak.voicecommands.app-resValues-56 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/build/generated/res/resValues/debug
+kh.com.deepal.cambodia.vannak.voicecommands.app-packageDebugResources-57 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+kh.com.deepal.cambodia.vannak.voicecommands.app-packageDebugResources-58 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+kh.com.deepal.cambodia.vannak.voicecommands.app-debug-59 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/build/intermediates/merged_res/debug/mergeDebugResources
+kh.com.deepal.cambodia.vannak.voicecommands.app-debug-60 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/debug/res
+kh.com.deepal.cambodia.vannak.voicecommands.app-main-61 /Users/digital/Documents/Personal/2026/Projects/100.Personal Research/DeepalVoiceCommands 13/app/src/main/res

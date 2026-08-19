@@ -22,8 +22,10 @@ class CommandRepository(private val context: Context) {
         }
     }
 
+    /** New commands land at the end of their category rather than jumping to the front. */
     suspend fun add(command: VoiceCommand) {
-        dao.insert(command.copy(id = 0))
+        val nextOrder = dao.maxSortOrderForCategory(command.category) + 1
+        dao.insert(command.copy(id = 0, sortOrder = nextOrder))
     }
 
     suspend fun update(command: VoiceCommand) {
@@ -32,6 +34,16 @@ class CommandRepository(private val context: Context) {
 
     suspend fun delete(command: VoiceCommand) {
         dao.delete(command)
+    }
+
+    /**
+     * Persists a drag-and-drop reorder: pass the full, already-reordered
+     * list of commands for one category (in their new display order) and
+     * this reassigns sortOrder = index for every one of them in one batch.
+     */
+    suspend fun reorder(categoryCommandsInNewOrder: List<VoiceCommand>) {
+        val reindexed = categoryCommandsInNewOrder.mapIndexed { index, cmd -> cmd.copy(sortOrder = index) }
+        dao.updateAll(reindexed)
     }
 
     /** Reads the original strings.xml "Chinese|Pinyin|Khmer|English" arrays for the initial seed only. */
@@ -49,14 +61,15 @@ class CommandRepository(private val context: Context) {
         val seeded = mutableListOf<VoiceCommand>()
         groups.forEach { (titleRes, arrayRes) ->
             val title = context.getString(titleRes)
-            context.resources.getStringArray(arrayRes).forEach { raw ->
+            context.resources.getStringArray(arrayRes).forEachIndexed { index, raw ->
                 val parts = raw.split("|")
                 seeded += VoiceCommand(
                     category = title,
                     chinese = parts.getOrElse(0) { "" },
                     pinyin = parts.getOrElse(1) { "" },
                     khmer = parts.getOrElse(2) { "" },
-                    english = parts.getOrElse(3) { "" }
+                    english = parts.getOrElse(3) { "" },
+                    sortOrder = index
                 )
             }
         }

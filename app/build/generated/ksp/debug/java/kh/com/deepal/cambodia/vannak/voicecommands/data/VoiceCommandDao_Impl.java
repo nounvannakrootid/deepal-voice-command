@@ -45,7 +45,7 @@ public final class VoiceCommandDao_Impl implements VoiceCommandDao {
       @Override
       @NonNull
       protected String createQuery() {
-        return "INSERT OR ABORT INTO `voice_commands` (`id`,`category`,`chinese`,`pinyin`,`khmer`,`english`) VALUES (nullif(?, 0),?,?,?,?,?)";
+        return "INSERT OR ABORT INTO `voice_commands` (`id`,`category`,`chinese`,`pinyin`,`khmer`,`english`,`sortOrder`) VALUES (nullif(?, 0),?,?,?,?,?,?)";
       }
 
       @Override
@@ -57,6 +57,7 @@ public final class VoiceCommandDao_Impl implements VoiceCommandDao {
         statement.bindString(4, entity.getPinyin());
         statement.bindString(5, entity.getKhmer());
         statement.bindString(6, entity.getEnglish());
+        statement.bindLong(7, entity.getSortOrder());
       }
     };
     this.__deletionAdapterOfVoiceCommand = new EntityDeletionOrUpdateAdapter<VoiceCommand>(__db) {
@@ -76,7 +77,7 @@ public final class VoiceCommandDao_Impl implements VoiceCommandDao {
       @Override
       @NonNull
       protected String createQuery() {
-        return "UPDATE OR ABORT `voice_commands` SET `id` = ?,`category` = ?,`chinese` = ?,`pinyin` = ?,`khmer` = ?,`english` = ? WHERE `id` = ?";
+        return "UPDATE OR ABORT `voice_commands` SET `id` = ?,`category` = ?,`chinese` = ?,`pinyin` = ?,`khmer` = ?,`english` = ?,`sortOrder` = ? WHERE `id` = ?";
       }
 
       @Override
@@ -88,7 +89,8 @@ public final class VoiceCommandDao_Impl implements VoiceCommandDao {
         statement.bindString(4, entity.getPinyin());
         statement.bindString(5, entity.getKhmer());
         statement.bindString(6, entity.getEnglish());
-        statement.bindLong(7, entity.getId());
+        statement.bindLong(7, entity.getSortOrder());
+        statement.bindLong(8, entity.getId());
       }
     };
   }
@@ -167,8 +169,27 @@ public final class VoiceCommandDao_Impl implements VoiceCommandDao {
   }
 
   @Override
+  public Object updateAll(final List<VoiceCommand> commands,
+      final Continuation<? super Unit> $completion) {
+    return CoroutinesRoom.execute(__db, true, new Callable<Unit>() {
+      @Override
+      @NonNull
+      public Unit call() throws Exception {
+        __db.beginTransaction();
+        try {
+          __updateAdapterOfVoiceCommand.handleMultiple(commands);
+          __db.setTransactionSuccessful();
+          return Unit.INSTANCE;
+        } finally {
+          __db.endTransaction();
+        }
+      }
+    }, $completion);
+  }
+
+  @Override
   public Flow<List<VoiceCommand>> observeAll() {
-    final String _sql = "SELECT * FROM voice_commands ORDER BY id ASC";
+    final String _sql = "SELECT * FROM voice_commands ORDER BY sortOrder ASC, id ASC";
     final RoomSQLiteQuery _statement = RoomSQLiteQuery.acquire(_sql, 0);
     return CoroutinesRoom.createFlow(__db, false, new String[] {"voice_commands"}, new Callable<List<VoiceCommand>>() {
       @Override
@@ -182,6 +203,7 @@ public final class VoiceCommandDao_Impl implements VoiceCommandDao {
           final int _cursorIndexOfPinyin = CursorUtil.getColumnIndexOrThrow(_cursor, "pinyin");
           final int _cursorIndexOfKhmer = CursorUtil.getColumnIndexOrThrow(_cursor, "khmer");
           final int _cursorIndexOfEnglish = CursorUtil.getColumnIndexOrThrow(_cursor, "english");
+          final int _cursorIndexOfSortOrder = CursorUtil.getColumnIndexOrThrow(_cursor, "sortOrder");
           final List<VoiceCommand> _result = new ArrayList<VoiceCommand>(_cursor.getCount());
           while (_cursor.moveToNext()) {
             final VoiceCommand _item;
@@ -197,7 +219,9 @@ public final class VoiceCommandDao_Impl implements VoiceCommandDao {
             _tmpKhmer = _cursor.getString(_cursorIndexOfKhmer);
             final String _tmpEnglish;
             _tmpEnglish = _cursor.getString(_cursorIndexOfEnglish);
-            _item = new VoiceCommand(_tmpId,_tmpCategory,_tmpChinese,_tmpPinyin,_tmpKhmer,_tmpEnglish);
+            final int _tmpSortOrder;
+            _tmpSortOrder = _cursor.getInt(_cursorIndexOfSortOrder);
+            _item = new VoiceCommand(_tmpId,_tmpCategory,_tmpChinese,_tmpPinyin,_tmpKhmer,_tmpEnglish,_tmpSortOrder);
             _result.add(_item);
           }
           return _result;
@@ -217,6 +241,37 @@ public final class VoiceCommandDao_Impl implements VoiceCommandDao {
   public Object count(final Continuation<? super Integer> $completion) {
     final String _sql = "SELECT COUNT(*) FROM voice_commands";
     final RoomSQLiteQuery _statement = RoomSQLiteQuery.acquire(_sql, 0);
+    final CancellationSignal _cancellationSignal = DBUtil.createCancellationSignal();
+    return CoroutinesRoom.execute(__db, false, _cancellationSignal, new Callable<Integer>() {
+      @Override
+      @NonNull
+      public Integer call() throws Exception {
+        final Cursor _cursor = DBUtil.query(__db, _statement, false, null);
+        try {
+          final Integer _result;
+          if (_cursor.moveToFirst()) {
+            final int _tmp;
+            _tmp = _cursor.getInt(0);
+            _result = _tmp;
+          } else {
+            _result = 0;
+          }
+          return _result;
+        } finally {
+          _cursor.close();
+          _statement.release();
+        }
+      }
+    }, $completion);
+  }
+
+  @Override
+  public Object maxSortOrderForCategory(final String category,
+      final Continuation<? super Integer> $completion) {
+    final String _sql = "SELECT COALESCE(MAX(sortOrder), -1) FROM voice_commands WHERE category = ?";
+    final RoomSQLiteQuery _statement = RoomSQLiteQuery.acquire(_sql, 1);
+    int _argIndex = 1;
+    _statement.bindString(_argIndex, category);
     final CancellationSignal _cancellationSignal = DBUtil.createCancellationSignal();
     return CoroutinesRoom.execute(__db, false, _cancellationSignal, new Callable<Integer>() {
       @Override
